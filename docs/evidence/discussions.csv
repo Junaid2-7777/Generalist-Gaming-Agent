@@ -1,0 +1,62 @@
+topic_id,evidence,area,topic_in_our_words,reading_note,url
+760722,staff,operations,Getting started and Discord,Keep code sharing on Kaggle and collaboration inside the team.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/760722
+768484,host,task,Genre list and audio,The host withholds genres and says no audio is needed.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/768484
+765399,question,rights,NitroGen eligibility,Keep noncommercial weights out of the default plan pending clearance.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/765399
+770253,question,rights,Qwen Community license,Check for a ruling before relying on the exception for pretrained weights.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/770253
+769848,staff,rights,Identity verification,Resolve verification issues before relying on eligibility.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/769848
+763335,staff,rights,MIT and third-party code,Separate Apache components and notices. Document runtimes. Minimal copies cannot win.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763335
+768887,staff,rights,Unlicensed public notebooks,Public visibility alone grants no MIT rights.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/768887
+769872,staff,operations,Holiday support,Slower responses expected until early January.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/769872
+769714,report,validation,Fifteen generalist runs,Interleave full episodes and evaluate restart effects after a delay.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/769714
+769176,question,runtime,Cadence and local versus remote scores,Account for variable viewports and the difference between game sets.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/769176
+768171,discussion,operations,Scope of accelerator use,Keep GPU use within Kaggle policy and project scope.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/768171
+768247,discussion,models,Skydive comparisons,No evidence of a runnable offline submission in this exchange.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/768247
+765426,host,task,Instability and learning during play,A host emphasizes adapting during the scored episode.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/765426
+766682,discussion,training,Fine-tuning priorities,Opinions vary. Require an isolated failure and a transfer test.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766682
+767994,report,operations,Queue delays,Reserve time for the notebook queue as well as scoring.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/767994
+768008,lead,research,Executable world models,Consider lightweight dynamics learned during play.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/768008
+767715,discussion,runtime,Hardware and design,Profile actual contention before choosing a larger model.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/767715
+767388,question,rights,Quantization and sample-informed rules,Check the base model plus derivatives and inference engine separately.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/767388
+766900,report,control,Supervision and rollback,Measure congestion and revert failed changes. Same-version spread was substantial.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766900
+766766,question,rights,AI-assisted development boundaries,Use the staff answer in 761341 and retain human review.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766766
+766753,lead,training,Human demonstrations on variants,Check modifications and rights before comparing or training.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766753
+766295,report,validation,First ten submissions and follow-ups,Unconditional overrides hurt. Reserve cold-start margin.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766295
+764170,report,models,Lumine 2 for browser games,Test menus and coordinate translation before live use.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/764170
+764917,lead,models,Qwen4 35B option,Compare latency and grounding on the same tasks.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/764917
+766264,report,validation,Replication of the V21 peak,One reported copy scored 0.358.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766264
+762534,question,rights,Controllers tied to known titles,No official approval found here. Exclude from our primary design.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/762534
+766215,lead,research,December 8 literature and notebook survey,Historical model and reference list. Recheck figures at the source.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766215
+766214,lead,control,Three-layer design proposal,Compare against a simpler control before adopting extra layers.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766214
+766155,report,validation,Practice Pack reader failures,Quarantine bounce_back and pulsegrid and a_dark_room until independently tested.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/766155
+765313,question,rights,Coding tools in local development,Keep permission for development distinct from evaluation constraints.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/765313
+764736,discussion,control,Blarglike navigation,Use this to design action-settling and move-cost tests.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/764736
+763717,discussion,runtime,Tolerance to inference delay,Measure latency in applied frames as well as milliseconds.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763717
+765358,question,operations,Where to start,Begin with the two pinned notebooks and the official interface.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/765358
+765384,question,scoring,Best reading and human references,Published scoring code explains aggregation. Human calibration details remain open.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/765384
+765086,report,scoring,Public score arithmetic,Treat full sample saturation as a limiting assumption.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/765086
+763960,question,rights,ChatGPT Plus development,No reliance on external services during the scoring run.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763960
+764117,question,rights,Personal game recordings,Clear rights and availability before use.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/764117
+764164,question,control,Autonomous adaptation,Start with episode-local updating. Test carryover separately.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/764164
+764552,report,operations,Immediate rerun failures,Distinguish platform errors from code and readiness failures.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/764552
+763861,discussion,scoring,Prevalence of sample routing,Anecdotal. Do not infer individual team strategies.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763861
+763830,question,rights,Minor participation,Read formal eligibility and staff guidance in 760722.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763830
+763810,report,validation,Pooled repeat variability,Small pooled estimate differs from later work. Estimate within our own agent.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763810
+763729,discussion,operations,RTX Pro 6000 access,Check accelerator choices and current quota directly in the notebook.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763729
+762902,report,validation,Unchanged submissions,Single runs can move by a full game equivalent.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/762902
+763537,report,control,Cross-game reward proxies,Passive income can fool the policy. Verify that actions cause milestones.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763537
+763460,lead,training,Teacher-guided distillation,Research lead only. Establish rights and a usable teacher first.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/763460
+762867,question,operations,Daily submissions,Five under current rules. Check before each batch.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/762867
+762744,report,runtime,Effective decision deadline,Derive the next grid from counted frames and handout delay.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/762744
+761698,lead,task,Browser practice and solver demonstrations,Prefer the official bundle for parity checks.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761698
+761749,lead,validation,Trajectory inspection,Log evidence and input effects locally with timing.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761749
+762024,question,task,Availability of genres,Superseded by host clarification in 768484.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/762024
+761523,report,operations,Rerun duration,Allow for queue time in addition to six to seven hours reported.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761523
+761671,lead,validation,Open jam game test set,Source for independent game evaluation. Also used in the 41-game arena.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761671
+761797,report,control,Gemma with CPU execution,Reports 0.304 with sample specialists.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761797
+761740,report,control,CPU-only explorer,Reference for a low-latency fallback.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761740
+761726,lead,research,AutoPILOT paper,Compare actions and macros against visual feedback controllers.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761726
+761670,report,operations,API access errors,Confirm account and official authorization before using CLI tooling.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761670
+761501,lead,training,Gameplay datasets,Investigate license and action-space alignment before any reuse.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761501
+761384,question,rights,Library and model choices,Check license and reproducibility against the competition rules.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761384
+761382,lead,research,Visual introduction,Orientation to the clock and action space.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761382
+761341,staff,rights,AI and automated ML tools,Staff allow appropriately licensed tools subject to rules. No blanket data-transfer permission.,https://www.kaggle.com/competitions/generalist-gaming-agent/discussion/761341
